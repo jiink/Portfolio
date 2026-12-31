@@ -5,6 +5,7 @@ import led_board_thumb from "../assets/led-board-thumb.jpg";
 import incrediplotter_thumb from "../assets/incrediplotter-thumb.jpg";
 import disposable_furnaces_thumb from "../assets/disposable-furnaces-thumb.jpg";
 import crankentimer_thumb from "../assets/crankentimer-thumb.jpg";
+import incredicalc_thumb from "../assets/incredicalc-thumb.jpg";
 function Home() {
   return (
     <>
@@ -14,10 +15,13 @@ function Home() {
       <h1>Jacob C's Portfolio</h1>
       <p>
         I'm Jacob C. Sometimes I go by <a href="https://www.merriam-webster.com/dictionary/jink" target="_blank" rel="noopener noreferrer">jiink</a> online.
-        For a long time I've enjoyed programming and software engineering,
-        and I like it when there's a tangible effect.
-        I also think it's a really fun challenge to work around limited computing resources.
+        Here's some stuff I made.
       </p>
+      <div className="project-card" onClick={() => window.location.href = 'https://jiink.github.io/incredicalculator'}>
+        <h3 className='project-card-title'>Incredicalculator</h3>
+        <p className="project-card-subtitle">An open-source programmer calculator you can build, script, or run anywhere</p>
+        <img className='thumbnail' src={incredicalc_thumb} />
+      </div>
       <Link to="/projects/crankentimer">
         <div className="project-card">
           <h3 className="project-card-title">Crankentimer</h3>
@@ -44,11 +48,7 @@ function Home() {
         <p className="project-card-subtitle">Minecraft mod; quick smelting for the hurried traveler</p>
         <img className='thumbnail' src={disposable_furnaces_thumb} />
       </div>
-      <p>There are more writeups I would like to make in the future.</p>
-      <p>
-        Is there something in particular I've worked on that you'd like me to write a post on? Please let me know!
-        If there's a project listing that doesn't have details inside, I'd still be happy to talk about it.
-      </p>
+
       <p className="read-the-docs">
         Find this site's source on <a href="https://github.com/jiink/Portfolio" target="_blank" rel="noopener noreferrer">GitHub</a>.
       </p>
