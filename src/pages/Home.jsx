@@ -6,6 +6,7 @@ import incrediplotter_thumb from "../assets/incrediplotter-thumb.jpg";
 import disposable_furnaces_thumb from "../assets/disposable-furnaces-thumb.jpg";
 import crankentimer_thumb from "../assets/crankentimer-thumb.jpg";
 import incredicalc_thumb from "../assets/incredicalc-thumb.jpg";
+import led_strip_thumb from "../assets/led-strip-temperature-thumb.jpg";
 function Home() {
   return (
     <>
@@ -41,6 +42,13 @@ function Home() {
           <h3 className='project-card-title'>The Incrediplotter</h3>
           <p className="project-card-subtitle">it can draw anything you tell it to</p>
           <img className='thumbnail' src={incrediplotter_thumb} />
+        </div>
+      </Link>
+      <Link to="/projects/led-strip-temperature-controller">
+        <div className="project-card">
+          <h3 className="project-card-title">LED Strip Temperature Controller</h3>
+          <p className="project-card-subtitle">a slider for the color temperature of a closet light</p>
+          <img className='thumbnail' src={led_strip_thumb} />
         </div>
       </Link>
       <div className="project-card" onClick={() => window.location.href = 'https://modrinth.com/mod/disposable-furnaces'}>
