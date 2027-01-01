@@ -24,7 +24,7 @@ function LedStripTemperatureController() {
   };
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+    <div style={{ textAlign: 'center' }}>
       <Link to="/">
         <button>Back to Home</button>
       </Link>
